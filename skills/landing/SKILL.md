@@ -1,11 +1,15 @@
 ---
-name: landing-page-polish-pass
-description: Use for premium polish passes on landing pages, SaaS homepages, portfolio pages, agency pages, pricing pages, and marketing pages. Focus on hero, CTA, trust signals, sections, motion, responsive spacing, and conversion clarity.
+name: landing
+description: Polish landing pages, SaaS homepages, pricing pages, and marketing pages.
 ---
 
-# landing-page-polish-pass
+# landing
 
 Use for premium polish passes on landing pages, SaaS homepages, portfolio pages, agency pages, pricing pages, and marketing pages. Focus on hero, CTA, trust signals, sections, motion, responsive spacing, and conversion clarity.
+
+## Handle Migration
+
+Canonical skill handle: `$landing`. Legacy internal name: `landing-page-polish-pass -> landing`.
 
 ## Global Rules
 

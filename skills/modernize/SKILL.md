@@ -1,11 +1,15 @@
 ---
-name: modernize-existing-html-ui
-description: Use when the user wants to improve an existing HTML/CSS/JS UI without rebuilding the whole project. Focus on layout, hierarchy, responsive behavior, accessibility, motion restraint, and maintainable CSS/JS. Do not install a full stack unless needed.
+name: modernize
+description: Modernize existing HTML/CSS/JS UI without rebuilding the whole project.
 ---
 
-# modernize-existing-html-ui
+# modernize
 
 Use when the user wants to improve an existing HTML/CSS/JS UI without rebuilding the whole project. Focus on layout, hierarchy, responsive behavior, accessibility, motion restraint, and maintainable CSS/JS. Do not install a full stack unless needed.
+
+## Handle Migration
+
+Canonical skill handle: `$modernize`. Legacy internal name: `modernize-existing-html-ui -> modernize`.
 
 ## Global Rules
 

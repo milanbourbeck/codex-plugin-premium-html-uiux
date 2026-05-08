@@ -1,11 +1,15 @@
 ---
-name: integrate-premium-html-uiux-stack
-description: Use when the user wants to integrate a premium Vanilla HTML frontend stack with Vite, Tailwind CSS, daisyUI, Alpine.js, htmx, Web Awesome, GSAP, Motion, Lenis, Swiper, and lottie-web. Use for new or existing HTML/CSS/JS projects. Do not use for React, Vue, Svelte, Next.js, Nuxt, or backend-only tasks unless explicitly requested.
+name: stack
+description: Integrate a premium Vanilla HTML UI/UX stack only where needed.
 ---
 
-# integrate-premium-html-uiux-stack
+# stack
 
 Use when the user wants to integrate a premium Vanilla HTML frontend stack with Vite, Tailwind CSS, daisyUI, Alpine.js, htmx, Web Awesome, GSAP, Motion, Lenis, Swiper, and lottie-web. Use for new or existing HTML/CSS/JS projects. Do not use for React, Vue, Svelte, Next.js, Nuxt, or backend-only tasks unless explicitly requested.
+
+## Handle Migration
+
+Canonical skill handle: `$stack`. Legacy internal name: `integrate-premium-html-uiux-stack -> stack`.
 
 ## Global Rules
 

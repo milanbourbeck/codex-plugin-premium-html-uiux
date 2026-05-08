@@ -1,0 +1,40 @@
+{
+  "name": "premium-html-uiux",
+  "version": "1.0.0",
+  "description": "Integrates and modernizes premium Vanilla HTML, CSS, JavaScript, Vite, Tailwind, daisyUI, Alpine.js, htmx, Web Awesome, GSAP, Motion, Lenis, Swiper, and lottie-web projects.",
+  "author": {
+    "name": "Milan Bourbeck",
+    "url": "https://github.com/milanbourbeck"
+  },
+  "homepage": "https://github.com/milanbourbeck/codex-plugin-premium-html-uiux",
+  "repository": "https://github.com/milanbourbeck/codex-plugin-premium-html-uiux",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "plugin",
+    "frontend",
+    "ui",
+    "ux",
+    "quality"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Premium HTML UI/UX",
+    "shortDescription": "Integrates and modernizes premium Vanilla HTML, CSS, JavaScript, Vite, Tailwind, daisyUI, Alpine.js, htmx, Web Awesome, GSAP, Motion, Lenis, Swiper, and lottie-web projects.",
+    "longDescription": "Integrates and modernizes premium Vanilla HTML, CSS, JavaScript, Vite, Tailwind, daisyUI, Alpine.js, htmx, Web Awesome, GSAP, Motion, Lenis, Swiper, and lottie-web projects.",
+    "developerName": "Milan Bourbeck",
+    "category": "Design",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Execute"
+    ],
+    "websiteURL": "https://github.com/milanbourbeck/codex-plugin-premium-html-uiux",
+    "brandColor": "#2563EB",
+    "defaultPrompt": [
+      "Integrate a lean premium HTML stack.",
+      "Modernize this HTML UI.",
+      "Polish this landing page."
+    ]
+  }
+}
